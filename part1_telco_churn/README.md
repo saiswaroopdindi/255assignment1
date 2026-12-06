@@ -1,6 +1,6 @@
 # Part 1 · Telco Customer Churn — End-to-End CRISP-DM
 
-> 🎥 **Video walkthrough:** to be uploaded · ✍️ **Article draft:** [`medium_article.md`](medium_article.md)
+> 🎥 **Video walkthrough:** [Watch Part 1](https://youtu.be/sS_LUAq1qM8) · ✍️ **Article draft:** [`medium_article.md`](medium_article.md)
 
 An end-to-end data-science case study on the [Kaggle Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 dataset (7,043 customers), built with an agentic AI coding assistant using the professor's *"expert CRISP-DM data scientist"*

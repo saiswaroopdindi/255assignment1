@@ -6,8 +6,8 @@
 
 | Deliverable | Link |
 |---|---|
-| 🎥 Part 1 video — Telco churn end-to-end | **To be recorded and uploaded** |
-| 🎥 Part 2 video — Replicating the professor's experiments | **To be recorded and uploaded** |
+| 🎥 Part 1 video — Telco churn end-to-end | [Watch from the start](https://youtu.be/sS_LUAq1qM8) |
+| 🎥 Part 2 video — Replicating the professor's experiments | [Jump to 4:02](https://youtu.be/sS_LUAq1qM8?t=242) |
 | ✍️ Medium article (Part 1) | [`part1_telco_churn/medium_article.md`](part1_telco_churn/medium_article.md) |
 | 💬 Chat transcript | [`transcript/`](transcript/) |
 

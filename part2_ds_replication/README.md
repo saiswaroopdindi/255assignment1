@@ -1,6 +1,6 @@
 # Part 2 · Replicating the `dlmastery/data_science_examples` experiments
 
-> 🎥 **Video walkthrough:** to be uploaded
+> 🎥 **Video walkthrough:** [Watch Part 2 starting at 4:02](https://youtu.be/sS_LUAq1qM8?t=242)
 
 Five experiments from the professor's [data_science_examples](https://github.com/dlmastery/data_science_examples) repo,
 re-implemented with an agentic coding assistant from the original prompts ([`PROMPTS.md`](PROMPTS.md)). Every project follows
